@@ -3,9 +3,7 @@ __pycache__/
 *$py.class
 
 .venv/
-venv/
-env/
-ENV/
+.env
 
 .ipynb_checkpoints/
 
