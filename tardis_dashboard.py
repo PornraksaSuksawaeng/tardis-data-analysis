@@ -2,9 +2,15 @@ import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
+import joblib
 
 df_clean = pd.read_csv("cleaned_dataset.csv", sep=",", encoding="utf-8")
-# lines_means = pd.read_csv("historical_means.csv", sep=";", encoding="utf-8")
+lines_means = pd.read_csv("historical_means.csv", encoding="utf-8")
+encode_gare = pd.read_csv("encode_gare.csv", encoding="utf-8")
+service_csv = pd.read_csv("le_service.csv", encoding="utf-8")
+
+model = joblib.load("model.joblib")
+
 
 def filter_df(df, gare_arrivee=None, gare_depart=None):
     if gare_arrivee is not None:
@@ -26,6 +32,27 @@ def punctuality_rate(df):
 
     on_time_arrivals = scheduled_trains - cancelled_trains - arrival_delayed_trains
     return round((on_time_arrivals / scheduled_trains * 100), 1)
+
+def prediction(df, month, gare_depart, gare_arrivee):
+    data = lines_means[(lines_means["Month"] == month) & (lines_means["Gare de départ"] == gare_depart) & (lines_means["Gare d'arrivée"] == gare_arrivee)]
+    
+    data["Gare de départ"] = encode_gare.loc[encode_gare["gare"] == gare_depart,"encoded"].iloc[0]
+    data["Gare d'arrivée"] = encode_gare.loc[encode_gare["gare"] == gare_arrivee,"encoded"].iloc[0]
+    data["Service"] = service_csv.loc[service_csv["service"] == data["Service"].iloc[0],"encoded"].iloc[0]
+    data["Year"] = date.year
+
+    # print(data.columns)
+    # print("------------")
+    # print(model.feature_names_in_)
+
+    data_model = data[model.feature_names_in_]
+    result = model.predict(data_model).item()
+
+    return float(round(result, 2))
+
+    # st.text(data["Gare de départ"])
+    # st.text(data["Gare d'arrivée"])
+    # st.text(data["Service"])
 
 st.set_page_config(
     page_title="Dashboard Stats SNCF",
@@ -58,15 +85,6 @@ show_graph1 = st.sidebar.checkbox("Afficher la moyenne des retard", value=True)
 show_graph2 = st.sidebar.checkbox("Afficher les causes de retard", value=True)
 
 st.title("Analyse des retards SNCF")
-
-col1, col2 = st.columns(2)
-
-if gare_arrivee is not None:
-    col1.markdown(f"### Gare d'arrivée sélectionnée : {gare_arrivee}")
-if gare_depart is not None:
-    col2.markdown(f"### Gare de départ sélectionnée : {gare_depart}")
-if gare_depart is None and gare_arrivee is None:
-    st.markdown("### Aucune gare d'arrivée sélectionnée.")
 
 st.divider()
 
@@ -151,8 +169,7 @@ with center:
         with st.spinner("Prédiction en cours ...", show_time=True):
             import time
             time.sleep(3)
-            # Ici on va déclancher l'exectution du modèle
-            result = 7.21
+            result = prediction(df_clean, month, gare_depart, gare_arrivee)
 
     if result is not None:
         exec_modele = False
