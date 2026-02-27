@@ -2,9 +2,9 @@
 
 > Predictive analysis and dashboard for SNCF TGV train delays 2018 to 2025.
 
-**Team:** Leo Bellard, Pornraksa Suksawaeng, Mathis Monnin
-**School:** EPITECH
-**Year:** 2025 to 2026
+**Team:** Leo BELLARD, Pornraksa SUKSAWAENG, Mathis MONNIN.  
+**School:** EPITECH — Bachelor Computer Science, Year 1 (B1).  
+**Project duration:** 5 days.  
 
 [![Python](https://img.shields.io/badge/Python-3.14+-blue)](https://www.python.org/downloads/)
 [![Pandas](https://img.shields.io/badge/Pandas-3.0+-green)](https://pandas.pydata.org/)
@@ -96,8 +96,7 @@ The dashboard opens at `http://localhost:8501`
 ├── project_dataset.csv # Raw source data
 ├── cleaned_dataset.csv # Output of tardis_eda.ipynb
 ├── historical_means.csv 
-├── le_arrivee.csv
-├── le_depart.csv
+├── encode_gare.csv
 └── le_service.csv
 ```
 
@@ -253,9 +252,8 @@ Prediction panel
 .
 ├── project_dataset.csv # Raw SNCF source data
 ├── cleaned_dataset.csv # Cleaned dataset
-├── historical_means.csv     
-├── le_arrivee.csv            
-├── le_depart.csv
+├── historical_means.csv
+├── encode_gare.csv
 ├── le_service.csv            
 ├── model.joblib # Trained prediction model
 │
@@ -283,7 +281,7 @@ Prediction panel
 
 ## Team
 
-This project was built end-to-end by three Epitech students. All steps - data cleaning, analysis, modelling, and dashboard development - were designed and implemented by the team.
+This project was completed in **5 days** by three first-year Bachelor Computer Science students (B1) at Epitech. All steps - data cleaning, analysis, modelling, and dashboard development - were designed and implemented by the team.
 
 | Name | Contributions |
 |---|---|
