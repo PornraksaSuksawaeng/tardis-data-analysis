@@ -17,4 +17,5 @@ __pycache__/
 *.log
 
 .DS_Store
-model.joblib
+.vscode/
+.ruff_cache
