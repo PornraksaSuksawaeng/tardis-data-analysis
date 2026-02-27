@@ -210,6 +210,8 @@ The Streamlit dashboard (`tardis_dashboard.py`) provides a no-code interface for
 
 ### Demo
 
+<img src="assets/demo.gif" width="700"/>
+
 ### Screenshots
 
 **Overview - network-wide statistics**
