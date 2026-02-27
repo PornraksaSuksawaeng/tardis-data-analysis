@@ -6,6 +6,11 @@
 **School:** EPITECH
 **Year:** 2025 to 2026
 
+[![Python](https://img.shields.io/badge/Python-3.14+-blue)](https://www.python.org/downloads/)
+[![Pandas](https://img.shields.io/badge/Pandas-3.0+-green)](https://pandas.pydata.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.0+-orange)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)](https://streamlit.io/)
+
 ---
 
 ## Project Overview
@@ -176,13 +181,13 @@ The Streamlit dashboard (`tardis_dashboard.py`) provides a no-code interface for
 ### Screenshots
 
 **Overview - network-wide statistics**
-![Dashboard overview](assets/screenshot_overview.jpg)
+<img src="assets/screenshot_overview.jpg" width="350"/>
 
 **Route filter - PARIS LYON to ANNECY**
-![Dashboard route filter](assets/screenshot_route.jpg)
+<img src="assets/screenshot_route.jpg" width="350"/>
 
 **Prediction panel - estimated delay for a selected date**
-![Dashboard prediction](assets/screenshot_prediction.jpg)
+<img src="assets/screenshot_prediction.jpg" width="350"/>
 
 ### Features
 
