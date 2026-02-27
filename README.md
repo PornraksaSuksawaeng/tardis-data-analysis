@@ -160,7 +160,7 @@ Temporal features
 
 ### Key Findings
 
-**Infrastructure is the #1 delay cause** - ~22% of all delay time, ahead of external causes (~20%) and traffic management (~18%)
+**Infrastructure is the #1 delay cause** - ~22% of all delay time, ahead of external causes (~21%) and traffic management (~20%)
 
 **July is consistently the worst month** - summer holiday peak load. May is the most punctual.
 
@@ -171,6 +171,38 @@ Temporal features
 **Best routes are short Paris-hub connections** — PARIS → REIMS, LE MANS, TOURS all under 3.5 min average delay
 
 ---
+
+## Visualisations
+
+### Delay Causes
+
+<img src="figures/prct_retard_cause.png" width="700"/>
+
+> Infrastructure leads all delay causes at 22%, followed by external causes (21.6%) and traffic management (20.6%).
+
+---
+
+### Year-over-Year Trend
+
+<img src="figures/retard_annuel.png" width="700"/>
+
+> Clear COVID-19 dip in 2020–2021. Delays rebounded from 2022 and hit a new high in 2025.
+
+---
+
+### Station Delay Heatmap
+
+<img src="figures/heatmap_retard_date_gare.png" width="700"/>
+
+> The 12 departure stations by average delays. July is the darkest column across almost all stations.
+
+---
+
+### Best & Worst Routes
+
+<img src="figures/top_routes.png" width="750"/>
+
+> International routes (Italy, Spain, Germany) are the most delayed. Short Paris-hub routes are the most punctual.
 
 ## Dashboard
 
@@ -253,9 +285,9 @@ This project was built end-to-end by three Epitech students. All steps - data cl
 
 | Name | Contributions |
 |---|---|
-| **Leo** | Data visualisation, EDA, Streamlit dashboard, documentation |
-| **Pornraksa** | Data cleaning, EDA, model integration, documentation |
-| **Mathis** | Machine learning, model optimisation, documentation |
+| **Leo BELLARD** | Data visualisation, EDA, Streamlit dashboard, documentation |
+| **Pornraksa SUKSAWAENG** | Data cleaning, EDA, model integration, documentation |
+| **Mathis MONNIN** | Machine learning, model optimisation, documentation |
 
 ---
 
