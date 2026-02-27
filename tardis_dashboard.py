@@ -1,7 +1,5 @@
 import streamlit as st
 import pandas as pd
-import matplotlib.pyplot as plt
-import numpy as np
 import joblib
 
 df_clean = pd.read_csv("cleaned_dataset.csv", sep=",", encoding="utf-8")
