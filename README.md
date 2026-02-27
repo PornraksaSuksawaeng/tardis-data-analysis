@@ -211,10 +211,6 @@ Prediction panel
 
 ```
 
-### Screenshot
-
-> Run `streamlit run tardis_dashboard.py` to view the live dashboard
-
 ---
 
 ## Project Structure
