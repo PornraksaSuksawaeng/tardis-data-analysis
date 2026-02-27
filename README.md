@@ -171,6 +171,19 @@ Temporal features
 
 The Streamlit dashboard (`tardis_dashboard.py`) provides a no-code interface for end users.
 
+### Demo
+
+### Screenshots
+
+**Overview - network-wide statistics**
+![Dashboard overview](assets/screenshot_overview.jpg)
+
+**Route filter - PARIS LYON to ANNECY**
+![Dashboard route filter](assets/screenshot_route.jpg)
+
+**Prediction panel - estimated delay for a selected date**
+![Dashboard prediction](assets/screenshot_prediction.jpg)
+
 ### Features
 
 ```
